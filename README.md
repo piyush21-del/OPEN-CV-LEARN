@@ -139,14 +139,6 @@ cv.destroyAllWindows()
 
 ---
 
-## 📚 Resources
-
-* Official Docs: https://docs.opencv.org/
-* YouTube Tutorials
-* Kaggle Projects
-
----
-
 ## 🤝 Contribution
 
 Feel free to contribute by adding:
